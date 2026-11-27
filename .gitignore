@@ -1,5 +1,6 @@
 # 임의로 설정한거
 *.jpg
+*.png
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
